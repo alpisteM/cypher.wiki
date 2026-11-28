@@ -10,7 +10,7 @@ A short guide for a table that knows the Cypher rules. The system shows every su
 - **Automation:** what the system applies on its own. **Assisted** (default): your clicks on your own sheet apply their costs; a die result that changes a sheet waits for a button on the card. **Automated**: those buttons apply themselves. Social choices (intrusions, rerolls, verdicts) are always buttons.
 - **Content Sources:** which Item compendia feed creation and the pickers. **Cypher table:** the RollTable for random cyphers.
 
-The system ships with no content. Create descriptors, species, types, foci, abilities, skills, equipment, cyphers and artifacts as Items, or use a content module. A type, focus, descriptor or species lists what it grants in Edit mode: drop abilities and items on those lists. **Browse** (Compendiums tab, or Shift+B) opens the Compendium Browser.
+The system ships with no content. The free [Cypher Reference Content](https://github.com/alpisteM/cypher-crd) module adds the Cypher Reference Document's descriptors, types, foci, species, abilities, skills, equipment and cyphers (install URL `https://github.com/alpisteM/cypher-crd/releases/latest/download/module.json`). Or create descriptors, species, types, foci, abilities, skills, equipment, cyphers and artifacts as Items, or use a content module. A type, focus, descriptor or species lists what it grants in Edit mode: drop abilities and items on those lists. **Browse** (Compendiums tab, or Shift+B) opens the Compendium Browser.
 
 ## Characters
 
