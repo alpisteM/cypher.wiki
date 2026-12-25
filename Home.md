@@ -16,7 +16,7 @@ The system ships with no content. The free [Cypher Reference Content](https://gi
 
 - **Creating:** a new character opens the creation wizard (Sentence, Pools, Skills, Equipment, Summary). Warnings never block. Dropping a descriptor, species, type or focus on the sheet applies its benefits; removing it reverses them.
 - **Play / Edit:** the lock switch among the window buttons (or Shift+E). Play keeps Pools editable; Edit unlocks everything.
-- **Wounds and recovery:** click a box to take or heal a wound. **Rally**, **Treat** and the recoveries are in the right column; the recovery card splits the points across the Pools.
+- **Wounds and recovery:** click a box to take or heal a wound. **Rally**, **Treat** and the recoveries are in the portrait column; the recovery card splits the points across the Pools.
 - **Items:** click a name to expand it, the icon to use it, right click (or ⋮) for the menu.
 - **Advancement:** four advancements per tier, then the next tier.
 - **Superheroes:** a type with a rank asks for the Superheroics Pool and shows the Superhero panel; power shifts become rows in the task dialog.
@@ -31,7 +31,7 @@ Every roll opens the **task dialog**: stat, difficulty, skill, assets, Effort an
 
 ## Party
 
-The **Party** actor shows the group's Pools, wounds, recoveries and XP, story awards, the Roll Request and **Item Awards**, where players claim revealed items.
+The **Party** actor shows the group's Pools, wounds, recoveries and XP, story awards, the Roll Request and the **Items** tab, where players claim revealed items. Click a portrait to mark a character: the GM's buttons act on the marked ones, or on everyone when nobody is marked.
 
 ## Effects
 
@@ -43,8 +43,8 @@ The **Effects** tab lists Active Effects with an on/off switch. An item's effect
 
 ## NPCs and vehicles
 
-- **NPC:** target PCs and click an attack; each gets a card with their defenses. Quick damage after Armor sits next to health.
-- **Vehicle:** a level, Armor and parts. Damage goes to a part, which breaks at 0.
+- **NPC:** target PCs and click an attack; each gets a card with their defenses. Damage comes from the attack's card, or from the damage button on the NPC's row in the combat tracker; Armor is taken off either way.
+- **Vehicle:** a level, Armor and parts. Each part has its own damage button and breaks at 0.
 
 ## By hand
 
