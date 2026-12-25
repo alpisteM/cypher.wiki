@@ -31,7 +31,7 @@ Every roll opens the **task dialog**: stat, difficulty, skill, assets, Effort an
 
 ## Party
 
-The **Party** actor shows the group's Pools, wounds, recoveries and XP, story awards, the Roll Request and the **Items** tab, where players claim revealed items. Click a portrait to mark a character: the GM's buttons act on the marked ones, or on everyone when nobody is marked.
+The **Party** actor shows the group's Pools, wounds, recoveries and XP, story awards, the Roll Request and the **Items** tab, where players claim revealed items. Tick a character's card, or **Select all**, to mark them: the GM's buttons act on the marked ones, or on everyone when nobody is marked.
 
 ## Effects
 
